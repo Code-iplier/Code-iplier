@@ -49,7 +49,7 @@ Forensic analysis on a TryHackMe disk image — timeline reconstruction, browser
 
 ---
 
-## Certified And Professional Gamer with Absolute experience in creating and producing a immense unplayable atmosphere
+## Certified And Professional Gamer with Absolute experience in creating and producing an immense unplayable atmosphere
 
 ## Find me (Totally Optional btw)
 
